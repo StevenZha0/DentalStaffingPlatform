@@ -1,0 +1,248 @@
+/* This file is generated with cursor. */
+.admin-page-title {
+  margin: 0 0 4px;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.admin-page-lead {
+  margin: 0 0 20px;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.admin-filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.admin-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.admin-filter-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.admin-input,
+.admin-select,
+.admin-textarea {
+  font: inherit;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 7px 10px;
+  background: var(--bg);
+  color: var(--text-h);
+  min-width: 110px;
+}
+
+.admin-input:focus,
+.admin-select:focus,
+.admin-textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 0;
+  border-color: var(--accent-border);
+}
+
+.admin-textarea {
+  min-height: 84px;
+}
+
+.admin-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 18px;
+  background: var(--social-bg);
+  transition: border-color 0.15s, box-shadow 0.15s;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.admin-card-clickable {
+  cursor: pointer;
+}
+
+.admin-card-clickable:hover {
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow);
+}
+
+.admin-card-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-card-main {
+  flex: 1;
+  min-width: 200px;
+  text-align: left;
+}
+
+.admin-card-title {
+  margin: 0 0 2px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--text-h);
+  text-align: left;
+}
+
+.admin-card-subtitle {
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.admin-card-badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.admin-card-actions-right {
+  margin-left: auto;
+  align-self: center;
+}
+
+.admin-meta {
+  color: var(--text);
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.admin-meta strong {
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+.admin-error {
+  color: #c0392b;
+  margin: 8px 0 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #fdecea;
+}
+
+.admin-success {
+  color: #1e8449;
+  margin: 8px 0 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #eafaf1;
+}
+
+.admin-form-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Detail page styles */
+.admin-detail {
+  max-width: 700px;
+}
+
+.admin-detail-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-detail-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+  flex-shrink: 0;
+}
+
+.admin-detail-title {
+  margin: 0;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.admin-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+
+.admin-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.admin-info-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.admin-info-value {
+  font-size: 0.95rem;
+  color: var(--text-h);
+  font-weight: 500;
+  word-break: break-word;
+}
+
+.admin-detail-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.admin-detail-section {
+  margin-bottom: 16px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--social-bg);
+}
+
+.admin-detail-section p {
+  margin: 6px 0 0;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .admin-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .admin-info-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,75 @@
+/* This file is generated with cursor. */
+
+.neg-page { max-width: 720px; }
+.neg-status { padding: 32px 0; text-align: center; color: var(--text); }
+
+.neg-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+.neg-title { margin: 0; font-size: 1.5rem; letter-spacing: -0.02em; }
+.neg-header-badges { display: flex; gap: 8px; }
+
+.neg-action-msg { padding: 10px 14px; border-radius: 8px; font-size: 0.9rem; margin-bottom: 16px; background: var(--accent-bg); color: var(--accent); }
+
+/* Timer */
+.neg-timer {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 20px; border-radius: 12px; margin-bottom: 20px;
+  background: var(--accent-bg); border: 2px solid var(--accent-border);
+}
+.neg-timer-label { font-size: 0.85rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text); }
+.neg-timer-value { font-size: 1.8rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--accent); }
+.neg-timer-warning { background: var(--accent-bg); border-color: var(--accent-border); }
+.neg-timer-warning .neg-timer-value { color: var(--accent); }
+.neg-timer-critical { background: var(--accent-bg); border-color: var(--accent-border); animation: neg-pulse 1s ease-in-out infinite; }
+.neg-timer-critical .neg-timer-value { color: var(--accent); }
+@keyframes neg-pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.7; } }
+
+/* Info grid */
+.neg-info-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 14px; padding: 18px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin-bottom: 20px; }
+.neg-info-item { display: flex; flex-direction: column; gap: 2px; }
+.neg-label { font-size: 0.8rem; font-weight: 500; color: var(--text); text-transform: uppercase; letter-spacing: 0.04em; }
+.neg-value { font-size: 0.95rem; color: var(--text-h); font-weight: 500; }
+@media (max-width: 480px) { .neg-info-grid { grid-template-columns: 1fr; } }
+
+/* Decisions */
+.neg-decisions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+.neg-decision-card { padding: 14px 16px; border-radius: 10px; border: 2px solid var(--border); text-align: center; display: flex; flex-direction: column; gap: 4px; transition: border-color 0.2s, background 0.2s; }
+.neg-decision-who { font-size: 0.8rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.03em; color: var(--text); }
+.neg-decision-status { font-size: 1.1rem; font-weight: 600; color: var(--text-h); }
+.neg-decision-card.accepted { border-color: var(--accent-border); background: var(--accent-bg); }
+.neg-decision-card.accepted .neg-decision-status { color: var(--accent); }
+.neg-decision-card.declined { border-color: var(--accent-border); background: var(--accent-bg); }
+.neg-decision-card.declined .neg-decision-status { color: var(--accent); }
+
+/* Actions */
+.neg-actions { display: flex; gap: 12px; margin-bottom: 24px; }
+
+/* Chat */
+.neg-chat-section { border-top: 1px solid var(--border); padding-top: 20px; }
+.neg-chat-title { margin: 0 0 12px; font-size: 1.1rem; }
+.neg-chat-log { max-height: 360px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding: 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--social-bg); margin-bottom: 10px; min-height: 120px; }
+.neg-chat-empty { text-align: center; color: var(--text); font-size: 0.9rem; margin: auto 0; }
+
+.neg-chat-bubble { max-width: 75%; padding: 8px 12px; border-radius: 12px; display: flex; flex-direction: column; gap: 2px; }
+.neg-chat-bubble.mine { align-self: flex-end; background: var(--accent-bg); border-bottom-right-radius: 4px; }
+.neg-chat-bubble.theirs { align-self: flex-start; background: var(--code-bg); border-bottom-left-radius: 4px; }
+.neg-chat-sender { font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; color: var(--text); }
+.neg-chat-text { font-size: 0.9rem; color: var(--text-h); line-height: 1.4; word-break: break-word; }
+.neg-chat-time { font-size: 0.7rem; color: var(--text); align-self: flex-end; }
+
+.neg-chat-form { display: flex; gap: 8px; }
+.neg-chat-input { flex: 1; font: inherit; font-size: 0.9rem; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: var(--text-h); }
+.neg-chat-input:focus { outline: 2px solid var(--accent); border-color: var(--accent-border); }
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .neg-timer { background: var(--accent-bg); }
+  .neg-timer-value { color: var(--accent); }
+  .neg-timer-warning { background: var(--accent-bg); }
+  .neg-timer-warning .neg-timer-value { color: var(--accent); }
+  .neg-timer-critical { background: var(--accent-bg); }
+  .neg-timer-critical .neg-timer-value { color: var(--accent); }
+  .neg-decision-card.accepted { background: var(--accent-bg); }
+  .neg-decision-card.accepted .neg-decision-status { color: var(--accent); }
+  .neg-decision-card.declined { background: var(--accent-bg); }
+  .neg-decision-card.declined .neg-decision-status { color: var(--accent); }
+}

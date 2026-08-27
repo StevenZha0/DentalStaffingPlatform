@@ -1,0 +1,98 @@
+/* This file is generated with cursor. */
+
+.bp-page {
+  max-width: 640px;
+}
+
+.bp-error {
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+.bp-header {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.bp-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+  flex-shrink: 0;
+}
+
+.bp-header-info {
+  min-width: 0;
+}
+
+.bp-name {
+  margin: 0 0 4px;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.bp-location {
+  color: var(--text);
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.bp-section {
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+}
+
+.bp-section-title {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+}
+
+.bp-bio {
+  margin: 0;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.bp-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+.bp-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.bp-info-item dt {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.bp-info-item dd {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-h);
+  word-break: break-word;
+}
+
+@media (max-width: 480px) {
+  .bp-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bp-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,104 @@
+/* This file is generated with cursor. */
+
+.my-interests-page {
+  max-width: 720px;
+}
+
+.mi-title {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.mi-lead {
+  margin: 0 0 20px;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.mi-loading,
+.mi-empty,
+.mi-error {
+  padding: 24px 0;
+  font-size: 0.95rem;
+}
+
+.mi-error {
+  color: var(--accent);
+}
+
+.mi-action-msg {
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+
+/* Cards */
+.mi-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mi-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--social-bg);
+  overflow: hidden;
+  transition: border-color 0.15s;
+}
+
+.mi-card:hover {
+  border-color: var(--accent-border);
+}
+
+.mi-card-main {
+  padding: 16px 18px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mi-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mi-card-position {
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.mi-card-badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.mi-card-business {
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.mi-card-details {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+
+.mi-detail {
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.mi-card-action {
+  padding: 0 18px 14px;
+}

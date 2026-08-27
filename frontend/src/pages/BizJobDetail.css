@@ -1,0 +1,44 @@
+/* This file is generated with cursor. */
+
+.biz-job-detail { max-width: 700px; }
+.bjd-status { padding: 32px 0; text-align: center; color: var(--text); }
+.bjd-error { color: var(--accent); }
+
+.bjd-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+.bjd-title { margin: 0; font-size: 1.5rem; letter-spacing: -0.02em; }
+
+.bjd-msg { padding: 10px 14px; border-radius: 8px; font-size: 0.9rem; margin-bottom: 16px; }
+.bjd-msg-ok { background: var(--accent-bg); color: var(--accent); }
+.bjd-msg-err { background: var(--accent-bg); color: var(--accent); }
+
+.bjd-info-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 16px; padding: 20px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+.bjd-info-item { display: flex; flex-direction: column; gap: 2px; }
+.bjd-label { font-size: 0.8rem; font-weight: 500; color: var(--text); text-transform: uppercase; letter-spacing: 0.04em; }
+.bjd-value { font-size: 0.95rem; color: var(--text-h); font-weight: 500; }
+@media (max-width: 480px) { .bjd-info-grid { grid-template-columns: 1fr; } }
+
+.bjd-note { margin-bottom: 16px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 10px; background: var(--social-bg); }
+.bjd-note p { margin: 6px 0 0; line-height: 1.5; }
+
+.bjd-worker-card { margin-bottom: 16px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 10px; background: var(--accent-bg); }
+.bjd-worker-name { margin: 4px 0 0; font-weight: 500; color: var(--text-h); }
+
+.bjd-nav-links { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+
+.bjd-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 24px; }
+
+.btn-danger-outline { color: var(--accent); background: transparent; border: 2px solid var(--accent-border); }
+.btn-danger-outline:hover { border-color: var(--accent); background: var(--accent-bg); }
+
+.bjd-edit-form { padding: 20px; border: 1px solid var(--border); border-radius: 12px; background: var(--social-bg); display: flex; flex-direction: column; gap: 16px; }
+.bjd-edit-title { margin: 0; font-size: 1.1rem; }
+.bjd-textarea { font: inherit; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text-h); resize: vertical; }
+.bjd-textarea:focus { outline: 2px solid var(--accent); border-color: var(--accent-border); }
+.bjd-edit-actions { display: flex; gap: 10px; }
+
+@media (prefers-color-scheme: dark) {
+  .bjd-msg-ok { background: var(--accent-bg); color: var(--accent); }
+  .bjd-msg-err { background: var(--accent-bg); color: var(--accent); }
+  .btn-danger-outline { color: var(--accent); border-color: var(--accent-border); }
+  .btn-danger-outline:hover { background: var(--accent-bg); }
+}

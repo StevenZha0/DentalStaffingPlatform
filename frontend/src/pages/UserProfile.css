@@ -1,0 +1,169 @@
+/* This file is generated with cursor. */
+
+.user-profile {
+  max-width: 720px;
+}
+
+.up-loading,
+.up-error {
+  padding: 32px 0;
+  text-align: center;
+  color: var(--text);
+}
+
+.up-error {
+  color: var(--accent);
+}
+
+/* Header card */
+.up-header-card {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--social-bg);
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.up-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+  flex-shrink: 0;
+}
+
+.up-header-info {
+  flex: 1;
+  min-width: 180px;
+}
+
+.up-name {
+  margin: 0 0 4px;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.up-email {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.up-badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.up-header-actions {
+  flex-shrink: 0;
+  display: flex;
+  gap: 8px;
+}
+
+/* Badge styles moved to App.css */
+
+/* Sections */
+.up-section {
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+}
+
+.up-section-title {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+}
+
+.up-muted {
+  color: var(--text);
+  font-size: 0.95rem;
+  margin: 0 0 12px;
+}
+
+.up-inline-error {
+  color: var(--accent);
+  font-size: 0.875rem;
+  margin: 8px 0 0;
+}
+
+/* Info grid */
+.up-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+.up-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.up-info-item dt {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.up-info-item dd {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-h);
+}
+
+@media (max-width: 480px) {
+  .up-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Biography */
+.up-biography {
+  margin: 0;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+/* File link */
+.up-file-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.95rem;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.up-file-link:hover {
+  color: var(--text-h);
+}
+
+/* Qualifications list */
+.up-quals-list {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.up-qual-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: var(--text-h);
+}
+
+/* Dark mode badge overrides moved to App.css */

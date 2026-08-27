@@ -1,0 +1,16 @@
+/* This file is generated with cursor. */
+.admin-entity-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--social-bg);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.admin-entity-card:hover {
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow);
+}

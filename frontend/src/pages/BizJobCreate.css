@@ -1,0 +1,10 @@
+/* This file is generated with cursor. */
+
+.biz-job-create { max-width: 560px; }
+.bjc-title { margin: 0 0 24px; font-size: 1.5rem; letter-spacing: -0.02em; }
+.bjc-form { display: flex; flex-direction: column; gap: 18px; }
+.bjc-select { font: inherit; font-size: 0.9rem; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text-h); width: 100%; }
+.bjc-select:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent-border); }
+.bjc-textarea { font: inherit; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text-h); resize: vertical; min-height: 60px; }
+.bjc-textarea:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent-border); }
+.bjc-actions { display: flex; gap: 12px; padding-top: 8px; }

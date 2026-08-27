@@ -1,0 +1,153 @@
+/* This file is generated with cursor. */
+
+.admin-shell {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--border);
+  padding: 16px 24px;
+}
+
+.admin-sidebar-toggle {
+  display: none;
+}
+
+.admin-header-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-header-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.admin-body {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  min-height: 0;
+}
+
+.admin-sidebar {
+  width: 220px;
+  min-width: 220px;
+  border-right: 1px solid var(--border);
+  padding: 12px 0;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: calc(100vh - 61px);
+  overflow-y: auto;
+}
+
+.admin-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0 8px;
+}
+
+.admin-nav-link {
+  display: block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  color: var(--text);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 0.95rem;
+  transition: background 0.15s, color 0.15s;
+}
+
+.admin-nav-link:hover {
+  background: var(--code-bg);
+  color: var(--text-h);
+}
+
+.admin-nav-link.active {
+  background: var(--accent-bg);
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.admin-logout-link {
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+  margin-inline: 8px;
+  padding-top: 12px;
+}
+
+.admin-content {
+  flex: 1;
+  padding: 32px;
+  overflow-y: auto;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .admin-body {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-sidebar-toggle {
+    display: inline-flex;
+  }
+
+  .admin-header-right {
+    display: none;
+  }
+
+  .admin-sidebar {
+    display: none;
+    width: 100%;
+    min-width: 0;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    padding: 0;
+  }
+
+  .admin-sidebar.open {
+    display: flex;
+    padding: 8px 0;
+  }
+
+  .admin-nav {
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 4px;
+    padding: 4px 8px;
+  }
+
+  .admin-nav-link {
+    white-space: nowrap;
+    padding: 8px 14px;
+    font-size: 0.875rem;
+  }
+
+  .admin-logout-link {
+    margin-top: 0;
+    border-top: none;
+    margin-inline: 0;
+  }
+
+  .admin-content {
+    padding: 20px 16px;
+  }
+}

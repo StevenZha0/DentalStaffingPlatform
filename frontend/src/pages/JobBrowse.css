@@ -1,0 +1,161 @@
+/* This file is generated with cursor. */
+
+.job-browse {
+  max-width: 780px;
+}
+
+.jb-title {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.jb-lead {
+  margin: 0 0 20px;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+/* Filters */
+.jb-filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.jb-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.jb-filter-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.jb-select,
+.jb-input {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 7px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-h);
+  min-width: 110px;
+}
+
+.jb-select:focus,
+.jb-input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 0;
+  border-color: var(--accent-border);
+}
+
+.jb-input {
+  width: 100px;
+}
+
+.jb-location-group {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.jb-detect-btn {
+  margin-bottom: 1px;
+}
+
+/* Status messages */
+.jb-loading,
+.jb-empty,
+.jb-error {
+  padding: 24px 0;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.jb-error {
+  color: var(--accent);
+}
+
+/* Job cards */
+.jb-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.jb-card {
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--social-bg);
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.jb-card:hover {
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow);
+}
+
+.jb-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.jb-card-position {
+  font-weight: 500;
+  color: var(--text-h);
+  font-size: 1rem;
+}
+
+.jb-card-business {
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.jb-card-details {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.jb-detail {
+  font-size: 0.85rem;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .jb-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .jb-location-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .jb-input {
+    width: 100%;
+  }
+}
+
+.jb-empty-hint { font-size: 0.9rem; color: var(--text); margin-top: 8px; }

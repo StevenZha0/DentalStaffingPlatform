@@ -1,0 +1,157 @@
+/* This file is generated with cursor. */
+.regular-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  flex: 1;
+  text-align: left;
+}
+
+.regular-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.regular-header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.regular-user-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.sidebar-toggle {
+  display: none;
+  font-size: 1.25rem;
+  padding: 4px 8px;
+}
+
+.regular-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.regular-sidebar {
+  width: 220px;
+  min-width: 220px;
+  border-right: 1px solid var(--border);
+  padding: 12px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.regular-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0 8px;
+  flex: 1;
+}
+
+.regular-nav-link {
+  display: block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  color: var(--text);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.95rem;
+  text-align: left;
+  text-decoration: none;
+  width: 100%;
+  box-sizing: border-box;
+  transition: background 0.15s, color 0.15s;
+}
+
+.regular-nav-link:hover {
+  background: var(--code-bg);
+  color: var(--text-h);
+}
+
+.regular-nav-link.active {
+  background: var(--accent-bg);
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.logout-link {
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+  margin-inline: 8px;
+  padding-top: 12px;
+  color: var(--text);
+}
+
+.logout-link:hover {
+  color: var(--accent);
+}
+
+.regular-content {
+  flex: 1;
+  padding: 32px;
+  overflow-y: auto;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .sidebar-toggle {
+    display: block;
+  }
+
+  .regular-header-right {
+    display: none;
+  }
+
+  .regular-body {
+    flex-direction: column;
+  }
+
+  .regular-sidebar {
+    width: 100%;
+    min-width: 0;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    padding: 0;
+    display: none;
+  }
+
+  .regular-sidebar.open {
+    display: flex;
+    padding: 8px 0;
+  }
+
+  .regular-nav {
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 4px;
+    padding: 4px 8px;
+  }
+
+  .regular-nav-link {
+    white-space: nowrap;
+    padding: 8px 14px;
+    font-size: 0.875rem;
+  }
+
+  .logout-link {
+    margin-top: 0;
+    border-top: none;
+    margin-inline: 0;
+    padding-top: 8px;
+  }
+
+  .regular-content {
+    padding: 20px 16px;
+  }
+}

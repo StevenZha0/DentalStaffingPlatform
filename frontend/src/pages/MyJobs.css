@@ -1,0 +1,21 @@
+/* This file is generated with cursor. */
+
+.my-jobs-page { max-width: 780px; }
+.mj-title { margin: 0 0 8px; font-size: 1.5rem; letter-spacing: -0.02em; }
+
+.mj-filters { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+.mj-filter-label { font-size: 0.8rem; font-weight: 500; color: var(--text); text-transform: uppercase; letter-spacing: 0.03em; }
+.mj-chip { display: inline-flex; align-items: center; gap: 4px; font-size: 0.85rem; cursor: pointer; padding: 4px 10px; border-radius: 20px; border: 1px solid var(--border); background: var(--bg); color: var(--text); transition: border-color 0.15s; }
+.mj-chip:has(input:checked) { border-color: var(--accent-border); background: var(--accent-bg); color: var(--accent); }
+.mj-chip input { display: none; }
+
+.mj-status, .mj-error { padding: 24px 0; text-align: center; font-size: 0.95rem; }
+.mj-error { color: var(--accent); }
+
+.mj-list { display: flex; flex-direction: column; gap: 10px; }
+.mj-card { padding: 16px 18px; border: 1px solid var(--border); border-radius: 10px; background: var(--social-bg); cursor: pointer; display: flex; flex-direction: column; gap: 6px; transition: border-color 0.15s, box-shadow 0.15s; }
+.mj-card:hover { border-color: var(--accent-border); box-shadow: var(--shadow); }
+.mj-card-top { display: flex; justify-content: space-between; align-items: center; }
+.mj-card-position { font-weight: 500; color: var(--text-h); }
+.mj-card-business { font-size: 0.9rem; color: var(--text); }
+.mj-card-details { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.85rem; color: var(--text); }

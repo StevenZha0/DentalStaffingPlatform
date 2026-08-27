@@ -1,0 +1,81 @@
+/* This file is generated with cursor. */
+
+.invitations-page {
+  max-width: 720px;
+}
+
+.inv-title {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.inv-lead {
+  margin: 0 0 20px;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.inv-loading,
+.inv-empty,
+.inv-error {
+  padding: 24px 0;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.inv-error {
+  color: var(--accent);
+}
+
+/* Cards */
+.inv-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inv-card {
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--social-bg);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.inv-card:hover {
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow);
+}
+
+.inv-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.inv-card-position {
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.inv-card-business {
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.inv-card-details {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+
+.inv-detail {
+  font-size: 0.85rem;
+  color: var(--text);
+}

@@ -1,0 +1,25 @@
+/* This file is generated with cursor. */
+
+.biz-jobs-page { max-width: 780px; }
+.bzj-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; flex-wrap: wrap; }
+.bzj-title { margin: 0; font-size: 1.5rem; letter-spacing: -0.02em; }
+.bzj-notice { margin: 0 0 16px; padding: 12px 14px; border-radius: 10px; background: var(--accent-bg); color: var(--accent); font-size: 0.9rem; }
+
+.bzj-filters { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+.bzj-filter-label { font-size: 0.8rem; font-weight: 500; color: var(--text); text-transform: uppercase; letter-spacing: 0.03em; }
+.bzj-chip { display: inline-flex; align-items: center; gap: 4px; font-size: 0.85rem; cursor: pointer; padding: 4px 10px; border-radius: 20px; border: 1px solid var(--border); background: var(--bg); color: var(--text); transition: border-color 0.15s; }
+.bzj-chip:has(input:checked) { border-color: var(--accent-border); background: var(--accent-bg); color: var(--accent); }
+.bzj-chip input { display: none; }
+
+.bzj-status, .bzj-error { padding: 24px 0; text-align: center; font-size: 0.95rem; }
+.bzj-error { color: var(--accent); }
+
+.bzj-list { display: flex; flex-direction: column; gap: 10px; }
+.bzj-card { padding: 16px 18px; border: 1px solid var(--border); border-radius: 10px; background: var(--social-bg); cursor: pointer; display: flex; flex-direction: column; gap: 6px; transition: border-color 0.15s, box-shadow 0.15s; }
+.bzj-card:hover { border-color: var(--accent-border); box-shadow: var(--shadow); }
+.bzj-card-top { display: flex; justify-content: space-between; align-items: center; }
+.bzj-card-position { font-weight: 500; color: var(--text-h); }
+.bzj-card-details { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.85rem; color: var(--text); }
+.bzj-card-worker { margin: 0; font-size: 0.85rem; color: var(--accent); font-weight: 500; }
+
+@media (prefers-color-scheme: dark) { .bzj-notice { background: var(--accent-bg); color: var(--accent); } }

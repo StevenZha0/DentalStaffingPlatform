@@ -1,0 +1,38 @@
+/* This file is generated with cursor. */
+
+.biz-profile { max-width: 720px; }
+
+.bzp-status { padding: 32px 0; text-align: center; color: var(--text); }
+.bzp-error { color: var(--accent); }
+
+.bzp-header-card {
+  display: flex; gap: 20px; align-items: flex-start;
+  padding: 24px; border: 1px solid var(--border); border-radius: 12px;
+  background: var(--social-bg); margin-bottom: 24px; flex-wrap: wrap;
+}
+.bzp-avatar { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 2px solid var(--border); flex-shrink: 0; }
+.bzp-header-info { flex: 1; min-width: 180px; }
+.bzp-name { margin: 0 0 4px; font-size: 1.5rem; letter-spacing: -0.02em; }
+.bzp-email { margin: 0 0 10px; font-size: 0.9rem; color: var(--text); }
+.bzp-badges { display: flex; gap: 8px; flex-wrap: wrap; }
+.bzp-header-actions { flex-shrink: 0; display: flex; gap: 8px; }
+
+.bzp-section { padding: 20px 0; border-top: 1px solid var(--border); }
+.bzp-section-title { margin: 0 0 12px; font-size: 1.1rem; }
+
+.bzp-info-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 16px; margin: 0; padding: 0; }
+.bzp-info-item { display: flex; flex-direction: column; gap: 2px; }
+.bzp-info-item dt { font-size: 0.8rem; font-weight: 500; color: var(--text); text-transform: uppercase; letter-spacing: 0.04em; }
+.bzp-info-item dd { margin: 0; font-size: 0.95rem; color: var(--text-h); }
+@media (max-width: 480px) { .bzp-info-grid { grid-template-columns: 1fr; } }
+
+.bzp-bio { margin: 0; line-height: 1.6; white-space: pre-wrap; }
+
+.bzp-notice {
+  padding: 14px 16px; border-radius: 10px;
+  background: var(--accent-bg); color: var(--accent);
+  font-size: 0.95rem; line-height: 1.5;
+}
+@media (prefers-color-scheme: dark) {
+  .bzp-notice { background: var(--accent-bg); color: var(--accent); }
+}

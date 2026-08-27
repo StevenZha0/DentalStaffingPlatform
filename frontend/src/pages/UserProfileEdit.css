@@ -1,0 +1,96 @@
+/* This file is generated with cursor. */
+
+.user-profile-edit {
+  max-width: 560px;
+}
+
+.upe-loading,
+.upe-error {
+  padding: 32px 0;
+  text-align: center;
+  color: var(--text);
+}
+
+.upe-error {
+  color: var(--accent);
+}
+
+.upe-title {
+  margin: 0 0 24px;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+/* Upload sections */
+.upe-upload-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.upe-avatar-preview {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+  flex-shrink: 0;
+}
+
+.upe-upload-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.upe-upload-label {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--text-h);
+  min-width: 60px;
+}
+
+.upe-upload-hint {
+  font-size: 0.8rem;
+  color: var(--text);
+}
+
+.upe-upload-msg {
+  margin: 10px 0 0;
+  font-size: 0.875rem;
+  color: var(--accent);
+}
+
+/* Form */
+.upe-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.upe-textarea {
+  font: inherit;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-h);
+  resize: vertical;
+  min-height: 80px;
+}
+
+.upe-textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 0;
+  border-color: var(--accent-border);
+}
+
+.upe-form-actions {
+  display: flex;
+  gap: 12px;
+  padding-top: 8px;
+}

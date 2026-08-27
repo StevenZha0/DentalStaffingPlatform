@@ -1,0 +1,90 @@
+/* This file is generated with cursor. */
+
+.apt-card {
+  gap: 10px;
+}
+
+.apt-title-block {
+  min-width: 0;
+}
+
+.apt-id {
+  margin-top: 2px;
+  font-size: 0.8rem;
+  color: var(--text);
+}
+
+.apt-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 8px;
+}
+
+.apt-name {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--text-h);
+}
+
+.apt-badges {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.apt-fields {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 2px;
+  text-align: left;
+}
+
+.apt-fields .admin-input {
+  width: 100%;
+}
+
+.apt-description-field .admin-input {
+  width: 100%;
+}
+
+.apt-field-read {
+  font-size: 0.95rem;
+  color: var(--text-h);
+  line-height: 1.45;
+  padding: 2px 0;
+}
+
+.apt-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 8px;
+}
+
+.apt-actions-main,
+.apt-actions-secondary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 700px) {
+  .apt-header {
+    flex-direction: column;
+  }
+
+  .apt-badges {
+    justify-content: flex-start;
+  }
+  .apt-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,102 @@
+/* This file is generated with cursor. */
+
+.job-detail {
+  max-width: 640px;
+}
+
+.jd-loading,
+.jd-error {
+  padding: 32px 0;
+  text-align: center;
+  color: var(--text);
+}
+
+.jd-error {
+  color: var(--accent);
+}
+
+.jd-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 4px;
+  flex-wrap: wrap;
+}
+
+.jd-title {
+  margin: 0;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.jd-business {
+  margin: 0 0 20px;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.jd-note {
+  margin-bottom: 20px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--social-bg);
+}
+
+.jd-note p {
+  margin: 6px 0 0;
+  line-height: 1.5;
+}
+
+.jd-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.jd-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 24px;
+}
+
+.jd-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.jd-value {
+  font-size: 0.95rem;
+  color: var(--text-h);
+  font-weight: 500;
+}
+
+@media (max-width: 480px) {
+  .jd-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Actions */
+.jd-actions {
+  padding-top: 4px;
+}
+
+.jd-action-msg {
+  font-size: 0.9rem;
+  margin: 0 0 12px;
+  color: var(--accent);
+}
+
+.jd-action-btns {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,22 @@
+/* This file is generated with cursor. */
+.neg-banner {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 16px; border-radius: 10px; margin-bottom: 16px;
+  background: var(--accent-bg); border: 2px solid var(--accent-border);
+  flex-wrap: wrap;
+}
+.neg-banner-urgent {
+  background: var(--accent-bg); border-color: var(--accent-border);
+  animation: neg-banner-pulse 1.2s ease-in-out infinite;
+}
+@keyframes neg-banner-pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.75; } }
+
+.neg-banner-content { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.neg-banner-icon { font-size: 1.1rem; flex-shrink: 0; }
+.neg-banner-text { font-size: 0.9rem; color: var(--text-h); }
+.neg-banner-text strong { font-variant-numeric: tabular-nums; }
+
+@media (prefers-color-scheme: dark) {
+  .neg-banner { background: var(--accent-bg); }
+  .neg-banner-urgent { background: var(--accent-bg); }
+}
